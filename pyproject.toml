@@ -1,0 +1,15 @@
+[project]
+name = "max-buy"
+version = "0.1.0"
+description = "this is a simple project about max blockchain exchange. use simple api to integration and quickly trade the token."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.21.0",
+    "alembic>=1.16.5",
+    "fastapi>=0.116.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.11.7",
+    "sqlalchemy>=2.0.43",
+    "uvicorn[standard]>=0.35.0",
+]
